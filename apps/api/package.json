@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@family-tree/shared": "workspace:*",
-    "@neondatabase/serverless": "^1.2.0",
+    "@neondatabase/serverless": "^1.2.2",
     "@node-rs/argon2": "^2.2.2",
     "compression": "^1.8.2",
     "cookie-parser": "^1.4.7",
@@ -34,7 +34,7 @@
     "@types/express": "^4.17.21",
     "@types/node": "^22.9.0",
     "drizzle-kit": "^0.31.11",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.6.3",
     "vitest": "^4.1.11"
   }
